@@ -44,7 +44,7 @@ Users will be able to use machine learning tools like tensorflow and jupyter not
 
 An important part of this project was getting feedback from potential users. During user testing, a lot of faults in the system and overall design were highlighted. The most important takeaways were that a similar product already existed and that the virtual machine had too little disk space. The product that already existed is called “Google Co-Lab”. Upon further investigation, we found that while it is free and a more established product it relies heavily on a time shared GPU. More computationally intensive tasks take a very long time on Co-Lab than they hypothetically would on Cloud Notebook.
 
-You can find the details of the user testing at this link: [https://docs.google.com/spreadsheets/d/1IS59nCklDFIgxQsj_OqysKkznrRN2kUF2vBV3Xp2cFM/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1IS59nCklDFIgxQsj_OqysKkznrRN2kUF2vBV3Xp2cFM/edit?usp=sharing)
+You can find the details of the user testing at this [link](https://github.com/LaconicPneumonic/cloud-notebook/wiki/User-Testing):
 
 _If the link is not active, please see your supervisor for the file._
 
