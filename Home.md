@@ -1,6 +1,6 @@
 # Cloud Notebook
 
-_Contact: Anthony Rolland [rolland@alum.mit.edu](mailto:rolland@alum.mit.edu) or [tonyprolland@gmail.com](mailto:tonyprolland@gmail.com) _
+Contact: Anthony Rolland [rolland@alum.mit.edu](mailto:rolland@alum.mit.edu) or [tonyprolland@gmail.com](mailto:tonyprolland@gmail.com)
 
 
 # Introduction
